@@ -1,0 +1,4 @@
+# NOTE: lazy-lock.json is intentionally NOT ignored. Commit it so every machine
+# gets identical plugin versions (`:Lazy restore`).
+.DS_Store
+*.swp
