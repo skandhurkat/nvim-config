@@ -32,7 +32,6 @@ return {
           map("gi", vim.lsp.buf.implementation, "Go to implementation")
           map("<leader>rn", vim.lsp.buf.rename, "Rename symbol")
           map("<leader>ca", vim.lsp.buf.code_action, "Code action")
-          map("<leader>f", function() vim.lsp.buf.format({ async = true }) end, "Format buffer")
           map("<leader>d", vim.diagnostic.open_float, "Line diagnostics")
         end,
       })

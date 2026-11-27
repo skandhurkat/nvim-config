@@ -2,7 +2,7 @@ local o = vim.opt
 
 o.termguicolors = true
 o.number = true
-o.relativenumber = true
+o.relativenumber = false
 o.cursorline = true
 o.signcolumn = "yes"
 o.scrolloff = 8
